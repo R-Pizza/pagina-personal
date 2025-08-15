@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página Personal</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&family=Pacifico&display=swap');
+
+        body {
+            background: linear-gradient(to bottom, #d0f0fd, #f0e6ff);
+            color: #2a2a72;
+            font-family: 'Love Ya Like A Sister', cursive;
+            margin: 20px;
+            animation: backgroundFade 10s ease-in-out infinite alternate;
+        }
+
+        @keyframes backgroundFade {
+            0% { background-color: #d0f0fd; }
+            100% { background-color: #e0d7ff; }
+        }
+
+        header {
+            background-color: #6ec1e4;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1::after {
+            content: " 💙🌺";
+        }
+
+        img {
+            display: block;
+            margin: 25px auto;
+            border-radius: 50%;
+            width: 160px;
+            border: 6px dashed #82cfff;
+            box-shadow: 0 0 20px #a3e0ff;
+            transition: transform 0.3s ease;
+        }
+
+        img:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        section {
+            background-color: #f9fafe;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(110, 193, 228, 0.3);
+            transition: all 0.3s ease-in-out;
+        }
+
+        section:hover {
+            box-shadow: 0 0 20px rgba(138, 201, 255, 0.6);
+        }
+
+        h2 {
+            color: #4a90e2;
+            font-family: 'Pacifico', cursive;
+            border-bottom: 2px dashed #82cfff;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style-type: "🧵 ";
+            padding-left: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(110, 193, 228, 0.3);
+        }
+
+        table, th, td {
+            border: 2px solid #6ec1e4;
+        }
+
+        th {
+            background-color: #82cfff;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        a {
+            color: #3b9be0;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #0a74da;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ALBA ROCIO ALEJANDRA JEREZ MARROQUIN</h1>
+    </header>
+
+    <img src="img/descarga.jpg" alt="Foto de perfil">
+
+    <section>
+        <h2>Sobre Mí</h2>
+        <p>Soy una estudiante de 5 informatica y estoy aprendiendo a crear aplicaciones web porque me encanta la programación. Me emociona aprender por mi cuenta y siempre busco mejorar mis habilidades. También disfruto de actividades creativas como el dibujo y la animación.</p>
+    </section>
+
+    <section>
+        <h2>Mis habilidades / intereses</h2>
+        <ul>
+            <li>HTML y CSS</li>
+            <li>Subir proyectos a GitHub</li>
+            <li>Crear páginas web simples</li>
+            <li>Me gusta aprender cosas nuevas</li>
+            <li>Desarrollar videojuegos</li>
+            <li>Aprender inglés</li>
+            <li>Dibujar y Animar</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Mi horario semanal</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Día</th>
+                    <th>Actividades</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Química, Matemáticas, Inglés, Dibujo, Emprendimiento, Tecnología</td>
+                </tr>
+                <tr>
+                    <td>Martes</td>
+                    <td>Tecnología, Computación, Matemáticas, Lectura, Lóg.Matemática, Taller</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>Contabiidad, Matemática, Rel.Industriales, Ingles,Química, Tecnología</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td>
+                    <td>Matemática, Robotica, Taller, Log.Matematica</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td>
+                    <td>Analisis, Electronica, Matematica, Edu.Fisica, Dibujo, Contabiidad</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    
+    <section>
+        <h2>Enlace a mi red social favorita</h2>
+        <p>Mi red favorita es <a href="https://www.tiktok.com/" target="_blank">Tiktok</a>.</p>
+    </section>
+
+</body>
+</html>
+
